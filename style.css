@@ -1,0 +1,291 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    color: #ffffff;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url(background.jpg);
+    width: 100%;
+    height: 108vh;
+    position: relative;
+    background-position: center center;
+    background-size: max(1500px, 100vh);
+    background-repeat: no-repeat;
+}
+.main .box{
+    height: 108vh;
+    width: 100%;
+    opacity: 0.7;
+    background-color: black;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0%;
+}
+nav{
+    display: flex;
+    max-width: 80vw;
+    height: 62px;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 16px ;
+  
+}
+nav img{
+    color: red;
+    width: 184px;
+    position: relative;
+    z-index: 10;
+}
+nav button{
+    position: relative;
+    z-index: 10;
+}
+.hero{
+    font-family: sans-serif;
+    height:79% ;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 0 30px;
+}
+.hero> :nth-child(1){
+    font-weight: 800;
+    font-size: 52px;
+    text-align: center;
+}
+.hero> :nth-child(2){
+    font-size: 21px;
+    font-weight: 500;
+    text-align: center;
+}
+.hero> :nth-child(3){
+    font-size: 17px;
+    font-weight: 400;
+    text-align: center;
+}
+.btn1{
+    padding: 5px 25px 5px;
+    background-color: rgba(23, 23,23,0.6);
+    color: white;
+    font-size: 17px;
+    border: solid 1px grey;
+    border-radius: 4px;
+    margin:0 8px 0  ;
+}
+.red-btn{
+background-color: rgb(223, 27, 27);
+padding: 13px 20px 13px 15px ;
+font-size: 20px;
+border-radius: 4px;
+font-weight: 500;
+border: none;
+margin:0 8px 0  ;
+}
+.hero-buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+.main input{
+padding: 15px 130px 15px 15px;
+font-size: 15px;
+border-radius: 4px; 
+background-color: rgba(23, 23,23,0.6);
+border: 1px solid grey;
+}
+.red-sn{
+    padding: 8px 18px 8px;
+    background-color: rgb(223, 27, 27);
+    font-weight: 500;
+    border-radius: 4px;
+    border: none;
+}
+.sepcover{
+    width: 103%;
+    left: -15px;
+    border: solid .25rem transparent ;
+    border-top-left-radius: 50% 100%;
+    border-top-right-radius: 50% 100%;
+    border-bottom: none;
+    background-position: center center;
+    position: relative;
+    background: linear-gradient(to right, rgba(33, 13, 22, 1) 16%, rgba(184, 40, 105, 1), rgba(229, 9, 20, 1), rgba(184, 40, 105, 1), rgba(33, 13, 22, 1) 84%);
+
+}
+.sep{
+    height: 88px;
+    border-top-left-radius: 50% 100%;
+    border-top-right-radius: 50% 100%;
+    border-bottom: none;
+    background: radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), black;
+    position: relative;
+    background-position: center center;
+}
+
+#sephead h2{
+    padding: 80px 160px 5px;
+    font-weight: 400;
+}
+.movies{
+    height: 270px;
+    width: 80%;
+   /* background-color:white;  */
+   padding: 15px 0 15px;
+    margin: 23px 10% 5px;
+   display: flexbox;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: space-evenly;
+   gap: 23px;
+}
+
+.box-img{
+    height: 260px;
+    width: 190px;
+    background-size:cover;
+    border-radius: 10px;
+}
+.reasons{
+    background-color: transparent;
+    height: 270px;
+    width: 82%;
+    left: -20px;
+    padding: 0 0 15px;
+    margin: 16px 10% 15px;
+   display: flexbox;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: space-evenly;
+   gap: 13px;
+}
+.join{
+    height: 265px;
+    width: 295px;
+    border-radius: 20px;
+    background: linear-gradient(to right, #1a2145, #42213c);;
+}
+.join p{
+    padding: 18px 15px 0 15px;
+    font-weight: 400;
+    color: #ffffffb3;
+}
+.box3> h2{
+    color: white;
+    font-weight: 400;
+    padding: 40px 160px 0;
+}
+.join h2{
+    color: white;
+    padding: 18px 15px 0 15px;
+    font-weight: 400;
+}
+.FAQ{
+    height: 530px;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    width: 81%;
+    left: -20px;
+    margin: 16px 10% 15px;
+   display: flexbox;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: space-evenly;
+}
+.que{
+    height: 14.5%;
+    width: 100%;
+    background-color: rgb(45,45,45);
+}
+.FAQ h2{
+    font-weight: 400;
+    align-content: space-around;
+    padding: 25px 0 10px 18px;
+}
+.box4> h2{
+    font-weight: 400;
+    padding: 40px 160px 0;
+}
+.box5{
+    
+    text-align: center;
+    padding: 40px 0 10px;
+}
+.buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 23px;
+    margin-bottom: 23px;
+}
+.box5 input{
+    padding: 15px 200px 15px 15px;
+    font-size: 15px;
+    border-radius: 4px; 
+    background-color: rgba(23, 23,23,0.6);
+    border: 1px solid grey;
+}
+.box6{
+    width: 82%;
+    height: 500px;
+    color: #ffffffb3;
+    margin-left: 10%;
+    margin-top: 1.5rem;
+}
+.link{
+    height: 35%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 20px 0 20px;
+    gap: 15%;
+}
+.link li{
+    list-style: none;
+    padding-top: 0.85rem;
+}
+.btn2{
+    padding: 5px 25px 5px;
+    background-color: rgba(23, 23,23,0.6);
+    color: white;
+    font-size: 17px;
+    border: solid 1px grey;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+.bottom{
+    margin-top: 30px;
+}
+h4{
+    margin-bottom:30px ;
+    font-weight: 400;
+    color: #ffffffb3;
+    font-size: 0.9rem;
+}
+.box6 a{
+    color: #ffffffb3;
+    font-size: .9rem;
+}
+.bottom p{
+    color: #ffffff80;
+    font-size: 0.75rem;
+}
+#call{
+    color: #ffffffb3;
+    font-size: 0.95rem;
+}
+#toLearn{
+    color: #448ef4;
+    font-size: .75rem;
+}
